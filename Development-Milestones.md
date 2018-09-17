@@ -1,6 +1,7 @@
 The development roadmap will be divided into Milestones, into which issues will be grouped and worked on. A list of the identified milestones and there implementation statuses can be found below. 
 
 Primary Development Roadmap
+
 *[Create the database.story package.](https://github.com/buddie123/GloomhavenStoryTracker/milestone/1)
 
 *[Create the database.user package](https://github.com/buddie123/GloomhavenStoryTracker/milestone/4)
