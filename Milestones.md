@@ -1,0 +1,1 @@
+The development roadmap will be divided into Milestones, into which issues will be grouped and worked on. A list of the identified milestones and there implementation statuses can be found below. 
