@@ -2,9 +2,9 @@ The development roadmap will be divided into Milestones, into which issues will 
 
 Primary Development Roadmap
 
-*[Create the database.story package.](https://github.com/buddie123/GloomhavenStoryTracker/milestone/1)
+*[Create the database.story package.](https://github.com/buddie123/GloomhavenStoryTracker/milestone/1) -Complete
 
-*[Create the database.user package](https://github.com/buddie123/GloomhavenStoryTracker/milestone/4)
+*[Create the database.user package](https://github.com/buddie123/GloomhavenStoryTracker/milestone/4) - In progress
 
 *[Create a StoryDatabase "asset" from which to populate the app](https://github.com/buddie123/GloomhavenStoryTracker/milestone/2)
 
